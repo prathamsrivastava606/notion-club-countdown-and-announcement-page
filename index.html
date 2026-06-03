@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notion Productivity Workshop 2026 — Notion Club VIT Bhopal</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ───────── NAV ───────── -->
+  <nav class="nav" id="navbar">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo">
+        <span class="logo-mark">N</span>
+        <span>Notion Club</span>
+      </a>
+      <ul class="nav__links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#speakers">Speakers</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="https://docs.google.com/forms/d/e/1FAIpQLScnbq8mwvUd1FkAt7ZfU9DTyS2p9maOtDOlLFOjnzfzcUaNOQ/viewform" target="_blank" class="nav__cta">Register</a></li>
+      </ul>
+      <button class="nav__burger" id="burger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav__mobile" id="mobileMenu">
+      <a href="#about">About</a>
+      <a href="#speakers">Speakers</a>
+      <a href="#faq">FAQ</a>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLScnbq8mwvUd1FkAt7ZfU9DTyS2p9maOtDOlLFOjnzfzcUaNOQ/viewform" target="_blank">Register</a>
+    </div>
+  </nav>
+
+  <!-- ───────── HERO ───────── -->
+  <section class="hero" id="home">
+    <div class="hero__bg-grid"></div>
+    <div class="hero__orb hero__orb--1"></div>
+    <div class="hero__orb hero__orb--2"></div>
+
+    <div class="hero__inner">
+      <div class="hero__badge reveal">
+        <span class="badge-dot"></span>
+        Notion Club VIT Bhopal · 2026
+      </div>
+
+      <h1 class="hero__title reveal reveal--delay-1">
+        Notion<span class="accent">Club</span><br />
+        <span class="hero__title--sub">Workshop 2026</span>
+      </h1>
+
+      <p class="hero__tagline reveal reveal--delay-2">
+        Organize. Focus. Thrive. A hands-on workshop to build your
+        ultimate productivity system using Notion — from scratch.
+      </p>
+
+      <div class="hero__actions reveal reveal--delay-3">
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLScnbq8mwvUd1FkAt7ZfU9DTyS2p9maOtDOlLFOjnzfzcUaNOQ/viewform" target="_blank" class="btn btn--primary">
+          Register Now
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#about" class="btn btn--ghost">Learn More</a>
+      </div>
+
+      <div class="hero__banner reveal reveal--delay-4">
+        <div class="banner__card">
+          <div class="banner__icon">📅</div>
+          <div>
+            <div class="banner__label">Date</div>
+            <div class="banner__value">1 July 2026</div>
+          </div>
+        </div>
+        <div class="banner__divider"></div>
+        <div class="banner__card">
+          <div class="banner__icon">⏰</div>
+          <div>
+            <div class="banner__label">Time</div>
+            <div class="banner__value">10:00 AM – 6:00 PM</div>
+          </div>
+        </div>
+        <div class="banner__divider"></div>
+        <div class="banner__card">
+          <div class="banner__icon">📍</div>
+          <div>
+            <div class="banner__label">Venue</div>
+            <div class="banner__value">AB1, Audi 1, VIT Bhopal</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ───────── COUNTDOWN ───────── -->
+  <section class="countdown-section" id="countdown">
+    <div class="container">
+      <div class="section-label reveal">⏳ Event Starts In</div>
+      <div class="countdown reveal reveal--delay-1" id="countdown-timer">
+        <div class="countdown__unit">
+          <div class="countdown__num" id="days">00</div>
+          <div class="countdown__label">Days</div>
+        </div>
+        <div class="countdown__sep">:</div>
+        <div class="countdown__unit">
+          <div class="countdown__num" id="hours">00</div>
+          <div class="countdown__label">Hours</div>
+        </div>
+        <div class="countdown__sep">:</div>
+        <div class="countdown__unit">
+          <div class="countdown__num" id="minutes">00</div>
+          <div class="countdown__label">Minutes</div>
+        </div>
+        <div class="countdown__sep">:</div>
+        <div class="countdown__unit">
+          <div class="countdown__num" id="seconds">00</div>
+          <div class="countdown__label">Seconds</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── ABOUT / ANNOUNCEMENT ───────── -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-label reveal">📢 Announcement</div>
+      <h2 class="section-title reveal reveal--delay-1">Everything You Need<br />to Know</h2>
+
+      <div class="about__grid">
+
+        <div class="info-card reveal">
+          <div class="info-card__icon">📒</div>
+          <h3>About the Workshop</h3>
+          <p>Notion Productivity Workshop 2026 is a hands-on, interactive session by Notion Club VIT Bhopal. You'll learn to build a complete personal productivity system — covering note-taking, project tracking, habit logging, and digital workspace organisation — all inside Notion.</p>
+        </div>
+
+        <div class="info-card reveal reveal--delay-1">
+          <div class="info-card__icon">📋</div>
+          <h3>Rules &amp; Instructions</h3>
+          <ul class="rule-list">
+            <li>Open to all VIT Bhopal students (any year / branch)</li>
+            <li>Individual participation only</li>
+            <li>Bring your own laptop with a browser installed</li>
+            <li>A free Notion account is required — create one before the event</li>
+            <li>Attendees are expected to be present for the full session</li>
+            <li>Mentors will be available to assist throughout</li>
+          </ul>
+        </div>
+
+        <div class="info-card reveal reveal--delay-2">
+          <div class="info-card__icon">🏛️</div>
+          <h3>Venue &amp; Platform</h3>
+          <p><strong>On-site:</strong> AB1, Audi 1, Academic Block<br />VIT Bhopal University</p>
+          <p style="margin-top: 1rem;"><strong>Online Resources:</strong> Workshop templates, guides, and session notes will be shared with registered participants via email 24 hours before the event.</p>
+          <div class="venue-tag">
+            <span>🔴 Live In-Person</span>
+          </div>
+        </div>
+
+        <div class="info-card reveal reveal--delay-3">
+          <div class="info-card__icon">🎁</div>
+          <h3>What You'll Gain</h3>
+          <ul class="rule-list">
+            <li>📜 Certificate of Participation for all attendees</li>
+            <li>🗂️ Ready-to-use Notion workspace templates</li>
+            <li>📚 Curated productivity resources &amp; reading list</li>
+            <li>🤝 Networking with like-minded students</li>
+            <li>💡 Hands-on experience with real workflows</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── SPEAKERS ───────── -->
+  <section class="speakers" id="speakers">
+    <div class="container">
+      <div class="section-label reveal">🎤 Guest Speakers</div>
+      <h2 class="section-title reveal reveal--delay-1">Meet the<br />Speakers</h2>
+
+      <div class="speakers__grid">
+
+        <div class="speaker-card reveal">
+          <div class="speaker-card__avatar" data-initials="01">
+            <div class="avatar-ring"></div>
+          </div>
+          <h3 class="speaker-card__name">Speaker 01</h3>
+          <p class="speaker-card__role">Productivity Mentor</p>
+          <p class="speaker-card__bio">Guiding students to build effective personal systems and sustainable productivity habits using Notion.</p>
+        </div>
+
+        <div class="speaker-card reveal reveal--delay-1">
+          <div class="speaker-card__avatar" data-initials="02">
+            <div class="avatar-ring"></div>
+          </div>
+          <h3 class="speaker-card__name">Speaker 02</h3>
+          <p class="speaker-card__role">Workspace Design Mentor</p>
+          <p class="speaker-card__bio">Specialises in designing clean, intuitive digital workspaces that keep students organised and focused.</p>
+        </div>
+
+        <div class="speaker-card reveal reveal--delay-2">
+          <div class="speaker-card__avatar" data-initials="03">
+            <div class="avatar-ring"></div>
+          </div>
+          <h3 class="speaker-card__name">Speaker 03</h3>
+          <p class="speaker-card__role">Notion Expert</p>
+          <p class="speaker-card__bio">An advanced Notion user who will walk through templates, databases, and automation workflows step by step.</p>
+        </div>
+
+        <div class="speaker-card reveal reveal--delay-3">
+          <div class="speaker-card__avatar" data-initials="04">
+            <div class="avatar-ring"></div>
+          </div>
+          <h3 class="speaker-card__name">Speaker 04</h3>
+          <p class="speaker-card__role">Community Coordinator</p>
+          <p class="speaker-card__bio">Leads the Notion Club community at VIT Bhopal and helps students connect, collaborate, and grow together.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── FAQ ───────── -->
+  <section class="faq" id="faq">
+    <div class="container faq__container">
+      <div class="faq__header">
+        <div class="section-label reveal">❓ FAQ</div>
+        <h2 class="section-title reveal reveal--delay-1">Got Questions?<br />We've Got Answers.</h2>
+      </div>
+
+      <div class="faq__list reveal reveal--delay-2">
+
+        <div class="faq-item">
+          <button class="faq-item__question" aria-expanded="false">
+            Who can attend the Notion Productivity Workshop?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-item__answer">
+            <p>The workshop is open to all currently enrolled students of VIT Bhopal University across all years and branches. No prior experience with Notion or productivity tools is required — the session is designed for complete beginners as well as students who already use Notion.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-item__question" aria-expanded="false">
+            Is there a registration fee?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-item__answer">
+            <p>No, the workshop is completely free for all VIT Bhopal students. Simply register through the form and bring your student ID on the day of the event.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-item__question" aria-expanded="false">
+            What should I bring to the workshop?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-item__answer">
+            <p>Please bring:</p>
+            <ul>
+              <li>Your laptop (fully charged) + charger</li>
+              <li>VIT Bhopal student ID card</li>
+              <li>A free Notion account (sign up at notion.so before the event)</li>
+            </ul>
+            <p style="margin-top:0.75rem;">Refreshments will be provided during the session.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-item__question" aria-expanded="false">
+            Do I need to know Notion before attending?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-item__answer">
+            <p>Not at all. The workshop starts from the basics and gradually covers more advanced features. Whether you've never opened Notion or use it daily, there will be something valuable for you. Mentors will be available throughout to assist you.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-item__question" aria-expanded="false">
+            Will I receive any materials or resources after the event?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-item__answer">
+            <p>Yes. All registered participants will receive the workshop's Notion templates, a curated resource list, and session notes via email within 48 hours of the event.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-item__question" aria-expanded="false">
+            Will I get a certificate for attending?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-item__answer">
+            <p>Yes, every participant who attends the workshop will receive a digital Certificate of Participation issued by Notion Club VIT Bhopal. Certificates will be shared via email within a week of the event.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-item__question" aria-expanded="false">
+            I have more questions — how can I reach out?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-item__answer">
+            <p>Feel free to email us at <a href="mailto:notion@vitbhopal.ac.in" class="faq-link">notion@vitbhopal.ac.in</a> or reach out to us on Instagram <a href="https://www.instagram.com/notion.vit/" target="_blank" class="faq-link">@notion.vit</a>. We usually respond within 24 hours.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ───────── FOOTER ───────── -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="logo-mark">N</span>
+        <span><strong>Notion Club</strong> VIT Bhopal</span>
+      </div>
+      <p class="footer__copy">© 2026 Notion Club VIT Bhopal. All rights reserved.</p>
+      <div class="footer__links">
+        <a href="mailto:notion@vitbhopal.ac.in">Contact</a>
+        <a href="https://www.instagram.com/notion.vit/" target="_blank">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
